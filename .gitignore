@@ -1,0 +1,28 @@
+# Build artifacts
+calc
+*.o
+*.dSYM/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+
+# macOS SPM
+macos-calc/.build/
+macos-calc/CalcApp.app
+
+# Xcode
+ios-calc/DerivedData/
+*.xcuserdata/
+xcuserdata/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
