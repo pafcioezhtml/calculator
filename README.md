@@ -16,12 +16,31 @@ A multi-platform calculator powered by a C++ engine with arbitrary-precision int
 
 ```
 calc.cpp              C++ engine (BigInt, parser, evaluator)
+Dockerfile            Interactive calculator in a container
 server.py             FastAPI server — bridges calc binary to the web frontend
 frontend/             React + Material-UI web app
 macos-calc/           Native macOS app (SwiftUI + Swift Package Manager)
 ios-calc/             Native iOS app (SwiftUI + Xcode project)
 test_server.py        41 pytest tests against the HTTP API
 test.sh               Shell-based regression tests against the binary
+```
+
+## Docker
+
+No dependencies needed — just Docker.
+
+```bash
+docker build -t calc .
+docker run -it calc
+```
+
+```
+Calculator (type 'quit' to exit)
+Supports: + - * / % ** ! sin cos tan sqrt abs log exp pi e
+
+> 100!
+93326215443944152681699238856266700490715968264381621468...
+> quit
 ```
 
 ## Web App

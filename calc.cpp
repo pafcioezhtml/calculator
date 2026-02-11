@@ -7,6 +7,7 @@
 #include <variant>
 #include <sstream>
 #include <algorithm>
+#include <cstdint>
 
 // ==================== BigInt ====================
 
